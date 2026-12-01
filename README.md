@@ -155,12 +155,14 @@ Authentication and tournament APIs were tested using Postman.
 
 Frontend and backend were tested locally.
 
-## Project Status
+## Screenshots
 
-Day 1: Project setup, database design, authentication, and tournament CRUD.
+<img width="947" height="437" alt="Screenshot 2026-12-01 183324" src="https://github.com/user-attachments/assets/ac7ae730-4ad7-4ada-bb3a-955b7308e45a" />
 
-Upcoming:
-- Day 2: Teams, players, and registrations.
-- Day 3: Fixtures and scheduling.
-- Day 4: Match results, points table, and leaderboards.
-- Day 5: Final frontend integration, testing, and documentation.
+<img width="941" height="440" alt="Screenshot 2026-12-01 183310" src="https://github.com/user-attachments/assets/930bb506-68c3-4ca7-b02e-a4575232683b" />
+<img width="932" height="440" alt="Screenshot 2026-12-01 183254" src="https://github.com/user-attachments/assets/084a8d40-e7de-4352-a028-3f22ada7eec9" />
+<img width="950" height="427" alt="Screenshot 2026-12-01 183239" src="https://github.com/user-attachments/assets/9906a13c-0b6d-4e33-a7d6-cbb074ca857a" />
+<img width="931" height="434" alt="Screenshot 2026-12-01 183214" src="https://github.com/user-attachments/assets/e245fb1f-2d51-487a-b5bf-5daf6978a722" />
+<img width="783" height="440" alt="Screenshot 2026-12-01 183200" src="https://github.com/user-attachments/assets/b84f8b6c-a135-4f2c-876c-2e43e32b0e61" />
+<img width="935" height="443" alt="Screenshot 2026-12-01 183135" src="https://github.com/user-attachments/assets/35d3b31d-3719-4a69-9bf9-029ab428f166" />
+
